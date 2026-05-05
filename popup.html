@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Soulslike Authenticator</title>
+  <style>
+    body {
+      width: 280px; 
+      background-color: #0c0c0e; 
+      color: #d4d4d4; 
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 20px;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: 18px;
+      font-weight: normal;
+      letter-spacing: 1px;
+      color: #ececec;
+      text-align: center;
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+
+    input[type=range] {
+      flex-grow: 1;
+      margin-right: 15px;
+      accent-color: #a9a9a9; 
+      cursor: pointer;
+    }
+
+    #volumeValue {
+      font-size: 16px;
+      color: #b0b0b0;
+      min-width: 40px; 
+      text-align: right;
+    }
+    
+    button {
+      background: #111;
+      color: #999;
+      border: 1px solid #333; 
+      padding: 10px;
+      width: 100%;
+      font-family: inherit;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.2s ease; 
+    }
+    
+    button:hover {
+      background: #1a1a1a; 
+      color: #ffffff; 
+      border-color: #666; 
+    }
+
+    button:focus, input:focus {
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Soulslike Authenticator</h2>
+
+  <div class="controls-row">
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.3" title="Volume">
+    <div id="volumeValue">30%</div>
+  </div>
+
+  <button id="testBtn">Test Animation</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
